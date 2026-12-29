@@ -8,7 +8,9 @@
 
 Oi, eu sou o **Nikolas**, mas pode me chamar de **Russo**.
 
-Sou desenvolvedor independente aqui do Brasil. Faço software de desktop, sites, bots de Discord e jogos, sempre atrás da mesma coisa: ficar leve, bonito e funcionar de primeira.
+No trabalho, sou **suporte técnico N2**: investigo e corrijo dados em Oracle com SQL e PL/SQL, e cuido de NFC-e, PDV e rede. Veja o [portfólio](https://frogliz.github.io/portfolio/) e o [LinkedIn](https://www.linkedin.com/in/nikolasrusso/).
+
+Também sou desenvolvedor independente aqui do Brasil. Faço software de desktop, sites, bots de Discord e jogos, sempre atrás da mesma coisa: ficar leve, bonito e funcionar de primeira.
 
 **Na bancada agora**
 
